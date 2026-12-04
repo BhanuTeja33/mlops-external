@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Runtime logs, MLflow local store & scratch
+logs/*.log
+logs/*.jsonl
+mlflow.db
+mlartifacts/
+mlruns/
+
+# OS
+.DS_Store
+Thumbs.db
